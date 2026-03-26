@@ -1,0 +1,65 @@
+body {
+    background-color: #f4f4f4;
+    /*deixa os elementos flexíveis, permitindo que possamos 
+    usar alguns comandos de posicionamento dos elementos filhos*/
+    display: flex;
+    justify-content: center; /* alinha os elementos na direção do flex*/
+    align-items: center; /* alinha os elementos na direção contrária do flex*/
+    /* HEIGHT é a altura do elemento. VH significa que estamos dando o tamanho pro 
+    elemento que corresponde a uma "porcentagem" da tela -> viewpoint height*/
+    height: 100vh;
+
+
+}
+
+#caixa {
+    background-color: #ffffff; /* cor de fundo da caixinha */
+    width: 350px; /* largura da caixinha*/
+    padding: 20px; /* espaços internos*/
+    border: 1px solid #cccccc; /* coloca borda, expessura e cor*/
+    border-radius: 10px; /* arredondamentos dos cantos*/
+
+}
+
+#input-tarefa {
+    width: 70%; /* largura calculada em cima do elemento pai (caixa)*/
+    padding: 10px; /* espaços internos do input*/
+    border-radius: 5px; /* arredondamento das bordas do input*/
+    border: 1px solid #cccccc;
+}
+
+#botao-adicionar {
+    padding: 10px;
+    cursor: pointer; /* transforma o cursor do mouse em "mãozinha"*/
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    background-color: rgb(27, 148, 148); /* cor de fundo do botão*/
+    color: #ffffff; /*cor do texto do botão*/
+}
+
+#titulo {
+    text-align: center; /*alinha o texto ao centro*/
+}
+
+.botao-remover {
+    border: none;
+    background: none;
+    cursor: pointer;
+
+}
+
+li {
+    list-style: none; /* remove o estilo de lista ( remove as "bolinhas")*/
+    background-color: #eeeeee;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px; /* margem na base do elemento*/
+
+    display: flex;
+    justify-content: space-between; /* coloca espaços entre os elementos*/
+    align-items: center;
+}
+
+#lista-tarefas {
+    padding: 0;
+}
